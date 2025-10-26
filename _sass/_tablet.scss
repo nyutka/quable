@@ -1,0 +1,235 @@
+////////////////////////////////////////////////////////////////////////////////
+
+// TABLET // screens superior to 800px wide ////////////////////////////////////
+
+////////////////////////////////////////////////////////////////////////////////
+
+
+@media screen and (min-width:768px) and (max-width:1080px)  {
+	$column-width: 60px !global;
+	$gutter-width: 20px !global;
+	$columns: 12 !global;
+	$total-width: 100% !global;
+
+	.wrapper{
+	    width: $total-width;
+	    > section{
+	    	margin-bottom: 20px;
+	    }
+	}
+
+
+	// IE HACK
+	.svg-container{
+	    width: 100%;
+	    height: 0;
+	    margin: 0 auto;
+	    position: relative;
+	    @include clearfix();
+	    svg {
+	        position: absolute;
+	        top: 0;
+	        left: 0;
+	    }
+	}
+
+	// ============================== HEADER SITE =================================
+
+	// SITE HEADER /////////////////////////////////////////////////////////////
+	////////////////////////////////////////////////////////////////////////////
+	.site-header, .site-header-shrink{
+	    h1{
+	    	@include column(2);
+	    	height: 40px;
+	    	text-align:left;
+	    	svg{
+	    		height: 80%;
+	    		text-align:left;
+	    	}
+	    }
+	    .hamburger{
+	    	display: none;
+	    }
+	    .site-nav, {
+	    	@include column(10);
+	    	ul{
+            	text-align: right;
+        	}
+        	li{
+        	    display: inline-block;
+        	    margin-left: 15px;
+        	}
+        	li.social-links{
+        	    margin-left: 10px;
+        	}
+	    	li, li a {
+	    		font: 800 12px/40px $raleway;
+	    	}
+	    	li.btn a{
+	    		height: 24px;
+	    		line-height: 24px;
+	    		margin-left: 0px;
+	    	}
+	    }
+	}
+	.site-header.site-header-shrink{
+	    .wrapper{ padding: 15px 0;}
+	}
+
+
+	// ============================== SITE FOOTER =================================
+
+	// SITE FOOTER /////////////////////////////////////////////////////////////
+	////////////////////////////////////////////////////////////////////////////
+	.site-footer{
+		.footer-nav,
+		.footer-contact{	@include column(3);}
+		.footer-socials{	@include column(6);}
+		.footer-nav{
+        	text-align: right;
+		}
+		.footer-contact{
+			p{
+				margin-bottom: 1.8em;
+			}
+		}
+	}
+
+
+
+    // ============================== REFERENCES BANNER =================================
+
+    // REFERCENCES  BANNER  ////////////////////////////////////////////////////
+	////////////////////////////////////////////////////////////////////////////
+	section.references-banner{
+        @include column(12);
+        margin-top: 30px;
+        margin-bottom: 30px;
+        ul{
+        	margin: 50px 0;
+        }
+        ul li{
+        	width: calc(100%/5);
+        	padding: 0 10px;
+        	img{
+    			width: auto;
+    			max-width: 110px;
+    			height: auto;
+    			max-height: 60px;
+    			&.verdifarm{
+    	        	max-width: 160px;
+    	    	}
+    		}
+        }
+    }
+
+
+    // ============================== CASE STUDY BANNER =================================
+
+    // CASE STUDY BANNER  //////////////////////////////////////////////////////
+	////////////////////////////////////////////////////////////////////////////
+	.case-study-banner{
+	    @include column(12);
+	    margin-top: 90px;
+	    min-height: 300px;
+	    blockquote{
+	        @include column(6);
+	        @include push(3);
+	        @include pull(3);
+	        margin-bottom: 80px;
+	        p.quote{
+	            margin-bottom: 30px;
+	            font-size: 20px;
+	        }
+	        p.author{
+	            font-size: 14px;
+	        }
+	    }
+	    > div{
+	        margin-top: -360px;
+	        float: left;
+	    }
+	}
+
+
+	// ============================== ASK A DEMO BANNER =================================
+
+	// ASK A DEMO BANNER   /////////////////////////////////////////////////////
+	////////////////////////////////////////////////////////////////////////////
+	section.askademo{
+    	/*@include column(12); --> pour le positionner au centre */
+    	margin-top: 90px;
+    	margin-bottom: 90px;
+    	padding: 45px 0 245px 0;
+    	/*.logo-symbol{
+    	    height: 80px;
+    	}*/
+    	h4{
+    		font-size: 22px;
+    		margin: 30px 0 45px 0;
+    	}
+    	input{
+    	    @include column(5);
+    	    @include push(2);
+        	margin-right: 0px;
+    	}
+    	button{
+    		@include column(3);
+    		@include pull(2);
+        	margin-left: 0px;
+    	}
+	}
+
+
+
+
+	// ============================== LEGAL PAGE =================================
+
+	// LEGALS  PAGE  ///////////////////////////////////////////////////////////
+	////////////////////////////////////////////////////////////////////////////
+	.legals .content{
+		@include column(8);
+		@include push(2);
+		@include pull(2);
+		margin-top: 60px;
+		margin-bottom: 60px;
+	}
+
+
+	// ============================== 404 PAGE =================================
+
+	// 404  PAGE  ///////////////////////////////////////////////////////////
+	////////////////////////////////////////////////////////////////////////////
+	.oops{
+		.catch-banner img{
+            margin-bottom: -90px;
+		}
+		.catch-banner > div{
+			@include column(8);
+			@include push(2);
+			@include pull(2);
+			padding: 30px;
+		}
+	}
+
+
+	// ============================== POSTS =================================
+
+	// POSTS ///// /////////////////////////////////////////////////////////////
+	////////////////////////////////////////////////////////////////////////////
+	.articles{
+		article{
+			@include column(8);
+			@include push(2);
+			@include pull(2);
+		}
+	}
+
+	article{
+		.container{
+			@include column(8);
+			@include push(2);
+			@include pull(2);
+		}
+	}
+}

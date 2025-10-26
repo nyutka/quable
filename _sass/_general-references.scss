@@ -1,0 +1,81 @@
+// ========================= REFERENCES PAGE ==============================
+
+.main-case-study{
+    .main-case-study-header{
+        background: white;
+        position: relative;
+        h2{
+            text-align: center;
+            color: $slate-black;
+            margin-bottom: 30px;
+        }
+        ul.key-facts{
+            li{
+                .number{
+                    display: block;
+                    background: $slate-light;
+                    border-radius: 50%;
+                    color: white;
+                    text-align: center;
+                }
+                .number-legend{
+                    color: $slate-medium;
+                }
+            }
+        }
+    }
+    .enjeux{
+        background: white;
+        position: relative;
+        z-index: 1000;
+        h3{
+            margin-bottom: 30px;
+            color: $tomato;
+        }
+        p{
+            font:700 18px/1.5em $raleway;
+            color: $slate-black;
+            border-color: $slate-black;
+        }
+    }
+    .illustration2{
+        img{
+            display: block;
+        }
+    }
+    .description,
+    .illustration3{
+        p{
+            margin-bottom: 30px;
+        }
+    }
+    .solution{
+        @extend .enjeux;
+        p{
+            margin-bottom:60px;
+        }
+        .illustration4{
+            z-index: 100;
+            max-width: none;
+        }
+    }
+    .illustration3{
+        position: relative;
+    }
+    .resultat{
+        @extend .enjeux;
+    }
+
+}
+
+
+.logo-grid{
+    h3{
+        text-align: center;
+        margin: 90px 0;
+        span{
+            border-bottom: solid 5px $slate-dark;
+            padding-bottom: 20px;
+        }
+    }
+}

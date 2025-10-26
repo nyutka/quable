@@ -1,0 +1,13 @@
+<section class="askademo wow fadeIn" data-wow-offset="50" data-wow-delay="0.2s">
+
+    <!-- {% include svg/logo-symbol.html %} -->
+
+    <h4> <!-- {{ include.catch }} --> Il est temps de se lancer !<br/>demander une démo personnalisée</h4>
+
+    <form method="POST" action="/contact.php">
+    	<input type="email" placeholder="renseignez ici votre email"  name="email" required/>
+    	<input type="hidden" name="_next" value="{{ "#merci" | prepend: page.url }}"/>
+    	<input type="text" name="_gotcha" style="display:none"/>
+    	<button type="submit" class="small-solidblue-button">Demander une démo</button>
+    </form>
+</section>

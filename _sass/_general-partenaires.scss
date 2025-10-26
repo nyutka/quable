@@ -1,0 +1,77 @@
+// ========================== PARTENAIRES PAGE =================================
+
+.partenaires{
+    .catch-banner{
+        h2{
+            color: white;
+            margin: 0 0 100px 0;
+        }
+    }
+    .benefits{
+        width: 100%;
+        float: left;
+        position: relative;
+        p{
+            color: $tomato;
+            position: absolute;
+
+        }
+    }
+    .argument{
+        width: 100%;
+        float: left;
+        text-align: center;
+        .title{
+            background: white;
+            text-align: left;
+            position: relative;
+
+            h4{
+                color: $slate-black;
+                text-transform: uppercase;
+                font: 900 18px $raleway;
+            }
+            h3{
+                color: $tomato;
+                font-size: 22px;
+            }
+        }
+        p{
+            background: $snow;
+            text-align: left;
+            font: 500 18px/26px $archer-medium;
+        }
+        .btn-container{
+            width: 100%;
+            float: left;
+            margin: 60px 0;
+        }
+        &.pim{
+            h3{
+                color: $tomato;
+            }
+        }
+        &.catalogue{
+            h3{
+                color: $skyblue;
+            }
+        }
+        &.multicanal{
+            h3{
+                color: $purple;
+            }
+        }
+    }
+    .conclusion{
+        text-align: center;
+        text-transform: uppercase;
+    }
+    h4{
+        color: $slate-black;
+        font: 800 20px/28px $raleway;
+        margin-bottom: 10px;
+    }
+    h3{
+        color: $tomato;
+    }
+}

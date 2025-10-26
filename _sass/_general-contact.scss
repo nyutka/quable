@@ -1,0 +1,58 @@
+// ============================== CONTACT PAGE =================================
+
+.contact{
+    .contact-info{
+        .adresse{
+            position: relative;
+            background: $tomato;
+            color: white;
+            padding: 20px;
+            font: 400 16px $raleway;
+            letter-spacing: 0.05em;
+            text-align: center;
+            p:not(:last-of-type){
+                margin-bottom: 20px;
+            }
+        }
+    }
+    .contact-form{
+        h3{
+            font-size: 18px;
+            text-transform: none;
+        }
+        form{
+            input, textarea{
+                width: 100%;
+                margin-bottom: 30px;
+            }
+            textarea{
+                height: 200px;
+            }
+            button{
+                @include clearfix();
+            }
+        }
+    }
+}
+
+
+input[type="text"],
+input[type="email"],
+textarea{
+    height: 45px;
+    border: solid 2px $slate-light;
+    border-radius: 2px;
+    transition: all 0.15s ease;
+    padding: 0 15px;
+    font: 400 16px $archer-medium;
+    color: $slate-dark;
+    &:focus{
+        border-color: $slate-medium;
+        outline: 0;
+    }
+}
+textarea{
+    padding: 15px;
+    line-height: 1.3em;
+    resize: vertical;
+}

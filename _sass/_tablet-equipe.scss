@@ -1,0 +1,65 @@
+////////////////////////////////////////////////////////////////////////////////
+
+// TABLET // screens superior to 800px wide ////////////////////////////////////
+
+////////////////////////////////////////////////////////////////////////////////
+
+
+@media screen and (min-width:768px) and (max-width:1080px)  {
+	$column-width: 60px !global;
+	$gutter-width: 20px !global;
+	$columns: 12 !global;
+	$total-width: 100% !global;
+
+
+	// ============================== EQUIPE PAGE =================================
+
+	// EQUIPE  PAGE  ///////////////////////////////////////////////////////////
+	////////////////////////////////////////////////////////////////////////////
+	.equipe{
+		.founders .profile{
+			@include column(4);
+			padding: 30px;
+			&:first-of-type{
+				@include push(2);
+			}
+			&:last-of-type{
+				@include pull(2);
+			}
+		}
+		.partners .profile{
+			@include column(3);
+			@include pull(0.5);
+			@include push(0.5);
+			padding: 30px;
+		}
+		.team{
+			h3{
+				@include column(4);
+				@include push(2);
+				@include pull(6);
+				padding: 30px;
+				text-align: right;
+
+			}
+			p{
+				@include column(6);
+				@include push(4);
+				@include pull(2);
+				margin-top: -60px;
+				padding: 90px 30px 30px;
+			}
+			img{
+				@include column(8);
+				@include pull(4);
+				margin-top: -90px;
+			}
+			h4{
+				@include column(6);
+				@include push(6);
+				padding: 30px;
+				margin-top: -90px;
+			}
+		}
+	}
+}

@@ -1,0 +1,132 @@
+// ============================== CATALOGUE PAGE =================================
+
+
+
+
+.catalogue .reference-in-numbers{
+    margin-top: 30px;
+    text-align: center;
+    .intro{
+        font: 400 21px $archer-medium;
+        margin-bottom: 45px;
+    }
+
+    h3{
+        margin-bottom: 15px;
+        color: $tomato;
+    }
+    .numbers{
+        background: $tomato;
+        float: right;
+        text-align: left;
+        padding-top: 45px;
+        padding-bottom: 45px;
+        z-index: 10;
+        span.circle{
+            display: inline-block;
+            width: 70px;
+            height: 70px;
+            background: white;
+            text-align: center;
+            border-radius: 50%;
+            font: 500 36px/65px $archer-medium;
+        }
+        span.legend{
+            color: white;
+        }
+        .result{
+            color: white;
+            margin-top: 15px;
+            span:first-child{
+                font: 400 40px $archer-book;
+            }
+        }
+    }
+    p.company-identity{
+        position: relative;
+        background: white;
+        z-index: 20;
+
+    }
+}
+
+.catalogue .resume{
+    border-bottom: solid 5px $slate-black;
+    margin-top: 90px;
+    h3{
+        text-align: center;
+        position: relative;
+        color: $slate-black;
+        span{
+            padding: 0 15px;
+            background: white;
+        }
+        &:before{
+            content: "";
+            position: absolute;
+            width: 100%;
+            height: 5px;
+            background: $slate-black;
+            top: 13px;
+            left: 0;
+            right: 0;
+            z-index: -2;
+        }
+    }
+    .steps{
+        margin: 45px 0;
+        @include clearfix();
+        li{
+            text-align: left;
+            color: $slate-dark;
+            p{
+                font: 500 30px $archer-medium;
+                padding-left: 15px;
+            }
+            h4{
+                font: 500 22px/24px $archer-medium;
+                padding-left: 15px;
+            }
+        }
+        svg{
+            width: 180px;
+        }
+    }
+}
+.catalogue section.step{
+    @include clearfix();
+    position: relative;
+    header{
+        background: white;
+        z-index: 200;
+        position: relative;
+        padding: 30px;
+    }
+    h4{
+        color: $slate-black;
+        font: 800 22px $raleway;
+        text-transform: uppercase;
+    }
+    h3{
+        color: $tomato;
+        font-size: 22px;
+        font-weight: 800;
+    }
+    p{
+        background: $snow;
+        font: 500 18px/22px $archer-medium;
+        padding-left: 30px;
+        padding-right: 30px;
+        padding-bottom: 30px;
+        z-index: -2;
+    }
+}
+
+
+
+.catalogue .conclusion{
+    .separator{
+        margin-bottom: 30px;
+        margin-top: 60px;
+    }
+}

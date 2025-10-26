@@ -1,0 +1,389 @@
+////////////////////////////////////////////////////////////////////////////////
+
+// MOBILE // screens inferior to 800px wide ///////////////////////////////////
+
+////////////////////////////////////////////////////////////////////////////////
+
+
+@media screen and (max-width: 768px) {
+	$column-width: 60px !global;
+	$gutter-width: 20px !global;
+	$columns: 12 !global;
+	$total-width: 100% !global;
+
+
+
+
+	// ============================== HOME PAGE =================================
+
+
+	// BANNER HOME PAGE ///////////////////////////////////////////////////////////////
+	////////////////////////////////////////////////////////////////////////////
+
+	/*.home .catch-banner p{
+		position: relative;
+		@include clearfix();
+		img{
+    		top: 0;
+    		left: 0;
+    	}
+    }*/
+
+	.home .catch-banner{
+		@include column(12);
+	    width: $total-width;
+	    padding-top: 0px;
+	    .horizontal-illustration{
+			display: none;
+
+			.banner-img3 {
+				left: 46%
+			}
+		}
+		.horizontal-illustration-static{
+			display: none;
+		}
+
+		.subtitle{
+			position:relative;
+        	@include column(4);
+        	padding: 80px 0 70px 0;
+			margin-left: 0 !important;
+        	&.horizontal{
+        		display: none;
+        	}
+			h2{
+				font: 900 12px $raleway;
+	            /*margin-left: 5%;
+	    		margin-right: 5%;*/
+			}
+		}
+		.illustration {
+			margin-right: 15px;
+		}
+	}
+
+	.home .subtitle {
+		&.vertical{
+			clear:both;
+			width: $total-width;
+		}
+    }
+
+
+	// BEGIN BANNER   /////////////////////////////////////////////////////
+	////////////////////////////////////////////////////////////////////////////
+	
+	section.begin{
+    	@include column(12);
+    	position:relative;
+    	padding: 50px 0 30px 0;
+    	margin: 0 0 20px 0;
+    	top:0;
+    	input{
+    	    @include column(10);
+    	    @include push(1);
+    	    @include pull(1);
+    	    position:relative;
+    	    margin-bottom: 10px;
+    	}
+    	button{
+    	    @include column(10);
+    	    @include push(1);
+    	    @include pull(1);
+    	    position:relative;
+    	    margin-bottom: 30px;
+    	}
+	}
+
+	.home .begin{
+		&.wow{ /* desactivation de l'animation */
+
+		 /*CSS transitions*/
+
+		 -o-transition-property: none !important;
+
+		 -moz-transition-property: none !important;
+
+		 -ms-transition-property: none !important;
+
+		 -webkit-transition-property: none !important;
+
+		 transition-property: none !important;
+
+		 /*CSS transforms*/
+
+		 -o-transform: none !important;
+
+		 -moz-transform: none !important;
+
+		 -ms-transform: none !important;
+
+		 -webkit-transform: none !important;
+
+		 transform: none !important;
+
+		 /*CSS animations*/
+
+		 -webkit-animation: none !important;
+
+		 -moz-animation: none !important;
+
+		 -o-animation: none !important;
+
+		 -ms-animation: none !important;
+
+		 animation: none !important;
+
+		}
+	}
+
+
+
+
+
+	// ============================== SECTIONS INDEX =================================
+
+
+    
+	// SUITE QUABLE ///////////////////////////////////////////////////////////////
+	////////////////////////////////////////////////////////////////////////////
+
+	.home{
+		.suite-quable{
+			@include column(12);
+			h4{
+			    @include column(8);
+			    @include push(2);
+			    @include pull(3);
+			    font: 700 24px $raleway;
+			    margin-bottom: 45px;
+			}
+			.separator{
+			    margin: 60px 0;
+			}
+		    .resume{
+		        @include column(10);
+		        @include push(1);
+		        @include pull(1);
+		        margin-bottom: 50px;
+		        .illustration{
+		            height: auto;
+		            width: 75%;
+		            margin: 0 auto;
+			        &.text {
+			        	text-align: center;
+			        }
+		       	}
+		    }
+		    #container-quable {
+		    	hr {
+					width:100%;
+					visibility:hidden;
+					margin:0;
+				}
+			}
+		    /*.comment{
+		        @include column(10);
+		        @include push(1);
+		        @include pull(1);
+		        margin-top: 60px;
+		        h5{
+		            width: 100%;
+		            margin: 10px auto;
+		        	padding: 50px 30px;
+		        }
+		    }*/
+		}
+	}
+
+
+
+
+	// APPROCHE METIER ///////////////////////////////////////////////////////////////
+	////////////////////////////////////////////////////////////////////////////
+
+	.approach-jobs{
+		h4{
+			padding-bottom: 35px;
+		}
+		.jobs{
+		    .teams{
+		        margin-top: 60px;
+		    }
+		    .team{
+		        @include column(10);
+		        @include push(1);
+		        @include pull(1);
+		        margin-bottom: $gutter-width;
+		        .profile{
+		        	width: 100px;
+		    	    height: 100px;
+		    	    margin: 0 auto;
+		    	    float: none;
+		        }
+		        h5{
+		        	width: 100%;
+		        	text-align:center;
+		        }
+		    }
+		    .centre{
+				display: none;
+				width: 200px;
+				height: 200px;
+				margin-top: -100px;
+				margin-left: -100px;
+				span{
+					font-size: 42px;
+		        	line-height: 200px - (2*$gutter-width);
+		    	}
+		    }
+		}
+	}
+
+
+
+
+	// APPROCHE ROISTE ///////////////////////////////////////////////////////////////
+	////////////////////////////////////////////////////////////////////////////
+
+	
+
+	.home{
+		.roiste{
+			.rouage{
+				&.trait{
+	    			display:none;
+	    		}
+	    	}
+	    	p.legendes{
+	    		display:none;
+	    	}
+	    	.rouage-horizontal{
+	    		display:none;
+	    	}
+			.rouage-vertical{
+				.leg{
+					@include column(10);
+		        	@include push(1);
+		        	@include pull(1);
+				    font: 700 20px $raleway;
+                	color: $slate-medium;
+                	margin-top:10px;
+                	font-style: italic;
+                	text-align: center;
+                	margin-bottom: 60px;
+                	/*&.right{
+                		text-align: right;
+                	}
+                	&.left{
+                		text-align: left;
+                	}*/
+				}
+			}
+			.separator{
+			    margin: 60px 0;
+			}
+		    .rouage-vertical{
+		        @include column(10);
+		        @include push(1);
+		        @include pull(1);
+		        margin-bottom: 40px;
+		        margin-top: 60px;
+		        .cog{
+		            height: auto;
+		            width: 320px;
+		            margin: 0 auto;
+		            /*&.right{
+		            	float:right;
+		            }
+		            &.left{
+		            	float:left;
+		            }*/	
+		        }
+		    }
+		}
+	}
+
+
+
+
+	// SOLUTIONS PIM ///////////////////////////////////////////////////////////////
+	////////////////////////////////////////////////////////////////////////////
+
+	.home .solutions{
+    	@include column(11);
+    	@include pull(0.5);
+    	@include push(0.5);
+    	margin-top: 20px;
+    	margin-bottom: 60px;
+    	text-align: center;
+    	h3{
+        	padding-bottom: 20px;
+        	font-size: 20px;
+        	padding-top: 40px;
+    	}
+    }
+	.home section[class *= solution-]{
+		padding: 30px 0;
+		@include column(11);
+	    @include push(0.5);
+	    @include pull(0.5);
+	    position: relative;
+		.illustration{
+		    width: 70%;
+		    position: absolute;
+		    padding: 30px 0 10px 0 !important;
+		    top: 0;
+		    left: 15%;
+		}
+		.description{
+		    width: 100%;
+		    text-align: left !important;
+		    padding: 30px;
+		    padding-top: 72%;
+		    h4{
+		        font: italic 500 18px $archer-medium;
+		    }
+		    h3{
+		        margin: 15px 0;
+		    }
+		    p{
+		        font: 700 22px $raleway;
+		        width: 100%;
+		        margin: 0 0 30px 0!important;
+		    }
+		    a.small-white-button{
+		    	padding: 14px;
+		    	width: 100%;
+		    	text-align: center;
+		    	font-size: 12px;
+		    	font-weight: 600;
+		    	line-height: 16px;
+		    	height: auto;
+		    	background: white;
+		    	color: $tomato;
+		    }
+		}
+	}
+	.home section.solution-02 .description{
+		a.small-white-button{
+			color: $purple;
+		}
+	}
+	.home section.solution-03 .description{
+		margin-bottom: 60px;
+		a.small-white-button{
+			color: $skyblue;
+		}
+	}
+
+	.home section.solution-04{
+		margin-top:0px;
+		.illustration{
+			margin-bottom: 25px;
+			width: 68%;
+		}
+	}
+
+}

@@ -1,0 +1,36 @@
+---
+layout: default
+title: Contact
+headtitle: Quable | besoin d'une démo ? Contactez-nous!
+footer_nav_order: 6
+---
+
+<div class="contact">
+<div class="wrapper">
+	<section class="contact-info">
+		<img src="{{base}} images/team-quable.jpg" alt="équipe quable" class="wow fadeIn" data-wow-duration="1.5s"/>
+		<div class="adresse wow fadeInBottomSmooth" data-wow-delay="0.5s">
+			<p>20 rue Jean et Marie Moinon<br/>75010 Paris<br/>FRANCE</p>
+			<p>+ 33 1 82 83 16 56</p>
+			<p>info[a]quable.fr</p>
+		</div>
+	</section>
+	<section class="contact-form wow fadeIn" data-wow-offset="0" data-wow-delay="1s">
+		<h3 class="align-right">Chez Quable, nous pensons qu’une discussion vaut bien plus que quelques pages web. Si vous êtes arrivés là c’est que vous avez des besoins et nous pourrions avoir des solutions, parlons en !</h3>
+		<form action="./contact.php" method="POST">
+			<input 		type="text" name="name" placeholder="Votre nom" required/>
+			<input 		type="email" name="mail" placeholder="Votre mail" required/>
+			<textarea 	name="message" placeholder="Votre message" required></textarea>
+			<input 		type="hidden" name="_next" value="{{ "#merci" | prepend: page.url }}"/>
+			<input 		type="text" name="_gotcha" style="display:none" />
+			<button 	type="submit" class="small-slate-button">Envoyer</button>
+		</form>
+	</section>
+	{% include references-banner.html %}
+</div><!-- end div.wrapper -->
+{% include merci.html %}
+
+
+
+
+</div><!-- en div.contact -->

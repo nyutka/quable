@@ -1,0 +1,224 @@
+////////////////////////////////////////////////////////////////////////////////
+
+// DESKTOP //  screens superior to 1080px wide /////////////////////////////////
+
+////////////////////////////////////////////////////////////////////////////////
+
+
+@media screen and (min-width: 1080px){
+	$column-width: 70px !global;
+	$gutter-width: 20px !global;
+	$columns: 12 !global;
+	$total-width: gridsystem-width($columns) !global;
+
+	.wrapper{
+	    width: gridsystem-width($columns);
+	    > section{
+	    	margin-bottom: 30px;
+	    }
+	}
+
+
+	// IE HACK
+	.svg-container{
+	    width: 100%;
+	    height: 0;
+	    margin: 0 auto;
+	    position: relative;
+	    @include clearfix();
+	    svg {
+	        position: absolute;
+	        top: 0;
+	        left: 0;
+	    }
+	}
+
+	// SITE HEADER /////////////////////////////////////////////////////////////
+	////////////////////////////////////////////////////////////////////////////
+	.site-header{
+	    h1{
+	    	@include column(2);
+	    	height: 40px;
+	    	text-align: left;
+	    	svg{
+	    		height: 100%;
+	    		text-align: left;
+	    	}
+	    }
+	    .hamburger{
+	    	display: none;
+	    }
+	    .site-nav{
+	    	@include column(10);
+	    	ul{
+	    	    text-align: right;
+	    	}
+	    	li{
+	    	    display: inline-block;
+	    	    margin-left: 25px;
+	    	}
+	    	li.social-links{
+	    	    margin-left: 15px;
+	    	}
+	    	li, li a {
+	    		font: 800 14px/40px $raleway;
+	    	}
+	    	li.btn a{
+	    		height: 40px;
+	    		line-height: 40px;
+	    	}
+	    }
+	}
+	.site-header.site-header-shrink{
+	    .wrapper{
+	        padding: 15px 0px;
+	    }
+	    h1{
+	        height: 30px;
+	    }
+	    .site-nav {
+	        li, li a{
+	            font: 800 14px/30px $raleway;
+	        }
+	        li:not(.btn){
+	            height: 30px;
+	            a:after{
+	                top: 30px;
+	            }
+	        }
+	        li.btn a{
+	            height: 30px;
+	            line-height: 30px;
+	            padding: 0 10px;
+	        }
+	    }
+	}
+
+	// SITE FOOTER /////////////////////////////////////////////////////////////
+	////////////////////////////////////////////////////////////////////////////
+	.site-footer{
+		.footer-nav,
+		.footer-contact{	@include column(3);}
+		.footer-socials{	@include column(6);}
+	}
+
+
+	// CASE STUDY BANNER  //////////////////////////////////////////////////////
+	////////////////////////////////////////////////////////////////////////////
+	.case-study-banner{
+	    @include column(12);
+	    margin-top: 90px;
+	    min-height: 300px;
+	    > div{
+	        margin-top: -360px;
+	        float: left;
+	    }
+	    blockquote{
+	        @include column(6);
+	        @include push(3);
+	        @include pull(3);
+	        margin-bottom: 80px;
+	        p.quote{
+	            margin-bottom: 30px;
+	            font-size: 20px;
+	        }
+	        p.author{
+	            font-size: 14px;
+	        }
+	    }
+	}
+
+
+	// ASK A DEMO BANNER   /////////////////////////////////////////////////////
+	////////////////////////////////////////////////////////////////////////////
+	section.askademo{
+    	/*@include column(12); --> pour le positionner au centre */
+    	margin-top: 60px;
+    	margin-bottom: 60px;
+    	padding: 45px 0 245px 0;
+    	/*.logo-symbol{
+    	    height: 80px;
+    	}*/
+    	h4{
+    		font-size: 22px;
+    		margin: 30px 0 45px 0;
+    	}
+
+    	/* Début A */
+
+    	/*
+    	input{
+    	    @include column(4);
+    	    @include push(3);
+        	margin-right: 0px;
+    	}
+    	button{
+    		@include column(2);
+    		@include pull(3);
+        	margin-left: 0px;
+    	}
+		*/
+
+    	input{
+    		@include column(6);
+    	    width: 30%;
+        	margin-right: 0px;
+        	margin-left: 27%;
+    	}
+    	button{
+    		@include column(3);
+    		width: 15%;
+        	margin-left: 0px;
+    	}
+
+    	/* Fin A */
+
+	}
+
+
+//======================================================================================//
+
+	
+	// LEGALS  PAGE  ///////////////////////////////////////////////////////////
+	////////////////////////////////////////////////////////////////////////////
+	.legals .content{
+		@include column(8);
+		@include push(2);
+		@include pull(2);
+		margin-top: 60px;
+		margin-bottom: 60px;
+	}
+
+
+	// 404  PAGE  ///////////////////////////////////////////////////////////
+	////////////////////////////////////////////////////////////////////////////
+	.oops{
+		.catch-banner img{
+            margin-bottom: -90px;
+		}
+		.catch-banner > div{
+			@include column(8);
+			@include push(2);
+			@include pull(2);
+			padding: 30px;
+		}
+	}
+
+	// POSTS ///// /////////////////////////////////////////////////////////////
+	////////////////////////////////////////////////////////////////////////////
+	.articles{
+		article{
+			@include column(8);
+			@include push(2);
+			@include pull(2);
+		}
+	}
+
+	article{
+		.container{
+			@include column(8);
+			@include push(2);
+			@include pull(2);
+		}
+	}
+}

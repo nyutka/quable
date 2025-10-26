@@ -1,0 +1,166 @@
+////////////////////////////////////////////////////////////////////////////////
+
+// TABLET // screens superior to 800px wide ////////////////////////////////////
+
+////////////////////////////////////////////////////////////////////////////////
+
+
+@media screen and (min-width:768px) and (max-width:1080px)  {
+	$column-width: 60px !global;
+	$gutter-width: 20px !global;
+	$columns: 12 !global;
+	$total-width: 100% !global;
+
+
+	// ============================== PIM PAGE =================================
+
+	// PIM PAGE  ///////////////////////////////////////////////////////////////
+	////////////////////////////////////////////////////////////////////////////
+	.pim{
+		.catch-banner{
+			h2{
+			    @include column(6);
+			    @include push(3);
+			    @include pull(3);
+			    border: solid 5px white;
+			}
+			.illustration{
+				@include clearfix();
+				margin-top: 70px;
+			}
+			.vertical-illustration{
+				display: none;
+			}
+		}
+		.pim-benefits{
+			@include column(12);
+			h4{
+			    @include column(8);
+			    @include push(2);
+			    @include pull(3);
+			    font: 700 24px $raleway;
+			}
+			.separator{
+			    margin: 60px 0;
+			}
+		    .benefit{
+		        @include column(4);
+		        &:first-of-type{
+		            margin-left: 0;
+		        }
+		        &:last-of-type{
+		            margin-right: 0;
+		        }
+		        .illustration{
+		            height: 200px;
+		            width: 160px;
+		            margin: 0 auto;
+		        }
+		    }
+		    .highlight{
+		        @include column(10);
+		        @include push(1);
+		        @include pull(1);
+		        margin-top: 60px;
+		        .illustration{
+		            width: 20%;
+		            float: left;
+		            padding-right: $gutter-width;
+		        }
+		        h5{
+		            width: 80%;
+		            float: left;
+                	padding: 50px 30px;
+		        }
+		    }
+		}
+		.pim-teams{
+        	@include column(12);
+        	.teams{
+        		//@include column(12);
+            	margin-top: 60px;
+        	}
+        	.team{
+            	@include column(5);
+            	margin-bottom: $gutter-width;
+            	.profile{
+            	    width: 100px;
+            	    height: 100px;
+            	    float: left;
+            	}
+            	&.marketing{
+                	@include push(1);
+            	}
+            	&.contenu{
+            		@include pull(1);
+            		margin-top: 60px;
+            		p{
+            			padding-left: 90px;
+            		}
+
+            	}
+            	&.web{
+                	@include push(1);
+                	p{
+	                    padding-right: 30px;
+            		}
+            	}
+            	&.it{
+            		@include pull(1);
+            	}
+        	}
+        	.pim{
+        		width: 160px;
+        		height: 160px;
+        		margin-top: -80px;
+        		margin-left: -80px;
+        		span{
+        			font-size: 36px;
+                	line-height: 160px - (2*$gutter-width);
+        		}
+        	}
+		}
+		.implementation{
+			.step{
+				&:not(.launching):before{
+               		left: $total-width*(((($gutter-width+$column-width)*5)-$gutter-width) / gridsystem-width($columns)) + 2*$total-width*(($gutter-width*.5)/gridsystem-width($columns));
+				}
+				h4{
+					@include column(3);
+                	@include push(1);
+                	padding-top: 40px;
+                	text-align: right;
+
+				}
+				.number, .rocket{
+				    @include column(2);
+				    text-align: center;
+				    span{
+				    	width: 100px;
+                    	height: 100px;
+                    	font: 500 32px/94px $archer-medium;
+                    }
+				}
+				p{
+					@include column(5);
+					@include pull(1);
+                	padding: 30px 60px 30px 30px;
+
+				}
+				&.launching{
+					> div{
+                    	@include column(5);
+                    	margin-left: -10px;
+					}
+					h4{
+						text-align: left;
+					}
+					.rocket{
+					    @include column(4);
+					    @include push(3);
+					}
+				}
+			}
+		}
+	}
+}

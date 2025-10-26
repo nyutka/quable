@@ -1,0 +1,122 @@
+////////////////////////////////////////////////////////////////////////////////
+
+// MOBILE // screens inferior to 800px wide ///////////////////////////////////
+
+////////////////////////////////////////////////////////////////////////////////
+
+
+@media screen and (max-width: 768px) {
+	$column-width: 60px !global;
+	$gutter-width: 20px !global;
+	$columns: 12 !global;
+	$total-width: 100% !global;
+
+
+	// ============================== CATALOGUE PAGE =================================
+
+	// CATALOGUE PAGE  ////////////////////////////////////////////////////////
+	////////////////////////////////////////////////////////////////////////////
+	.catalogue .catch-banner h2{
+   		font-size: 22px;
+
+	}
+	.catalogue .reference-in-numbers{
+		width: 100%;
+	    .numbers{
+        	@include column(10);
+        	@include pull(1);
+        	@include push(1);
+        	//padding-left: 2*$column-width + 3*$gutter-width;
+        	font-size: 18px;
+        	padding: 20px;
+        	p.number{
+        		width: calc(100%/3);
+        		float: left;
+        		margin-left: 0;
+        		position: relative;
+        		&:not(:last-of-type):after{
+        		    content: "×";
+        		    position: absolute;
+        		    top: 35px;
+        		    right: 5%;
+        		    color: white;
+        		    font: 400 30px/10px $archer-book;
+        		}
+        	}
+        	.result{
+
+        		width: 100%;
+           		span{
+           			width:100%;
+           			display: inline-block;
+           		}
+           	}
+	    }
+	    h3{
+	    	text-align: center;
+	    }
+	    p.company-identity{
+        	@include column(10);
+        	@include push(1);
+        	@include pull(1);
+        	padding: 30px;
+        	text-align: left;
+        	img{
+            	height: 50px;
+            	margin-top: 15px;
+        	}
+        }
+	}
+	.catalogue .resume{
+		@include column(10);
+		@include push(1);
+		@include pull(1);
+		h3{
+			width: 100%;
+			&:before{
+				display: none;
+			}
+		}
+		.steps{
+			li{
+			    @include column(8);
+			    @include push(2);
+			    @include pull(2);
+			    margin-bottom: 40px;
+			}
+		}
+	}
+	.catalogue{
+		.illustration-vertical{
+			display: none;
+		}
+		section.step1,
+		section.step2,
+		section.step3,
+		section.step4{
+			.illustration{
+				@include clearfix();
+
+				display: none;
+			}
+			header, p{
+				@include clearfix();
+
+				@include column(10);
+				@include push(1);
+				@include pull(1);
+				text-align: left;
+				padding: 30px;
+			}
+			header{
+				padding: 30px 0;
+			}
+		}
+		.conclusion{
+			@include column(10);
+			@include push(1);
+			@include pull(1);
+			text-align: center;
+		}
+	}
+}

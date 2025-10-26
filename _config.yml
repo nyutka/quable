@@ -1,0 +1,21 @@
+# Site settings
+title: Quable
+email: contact@quable.com
+description: Gestion centralisée de référentiel produit et Automatisation de catalogues
+baseurl: "quable" # the subpath of your site, e.g. /blog/
+url: "https://www.quable.com" #http://www.quable.com the base hostname & protocol for your site
+twitter_username: QuablePim
+github_username:  jekyll
+
+# Build settings
+markdown: kramdown
+gems:
+  - octopress-autoprefixer
+  - jekyll-paginate
+sass:
+    style: :compressed
+
+paginate: 10
+paginate_path: '/articles/page:num'
+
+permalink: none

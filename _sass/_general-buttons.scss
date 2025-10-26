@@ -1,0 +1,163 @@
+// ===================================== BUTTONS ===============================
+
+.button{
+    display: inline-block;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    font-family: $raleway;
+    &:hover, &:focus, &:active{
+        outline: none;
+    }
+}
+
+%big{
+    height: 60px;
+    padding: 0 60px;
+    border: solid transparent 2px;
+    font: 800 20px/60px $raleway;
+    text-transform: uppercase;
+}
+%medium{
+    height: 50px;
+    padding: 0 50px;
+    border: solid transparent 2px;
+    font: 800 18px/50px $raleway;
+    text-transform: uppercase;
+}
+%small{
+    height: 30px;
+    padding: 0 30px;
+    border: solid transparent 2px;
+    font: 800 12px/30px $raleway;
+    text-transform: uppercase;
+}
+
+%red{
+    color: white;
+    border-color: $tomato;
+    background: $tomato;
+    &:hover,
+    &:focus{
+        background: hsl(359,100%,68%); 
+        color: $tomato;
+        background: white;
+    }
+    &:active{
+        color: $tomato-medium;
+        border-color: $tomato-medium;
+    }
+}
+
+%slate{
+    color: $slate-dark;
+    border-color: $slate-dark;
+    background: white;
+    &:hover,
+    &:focus{
+        background: $slate-dark;
+        color: white;
+    }
+    &:active{
+        background: darken($slate-dark,10%);
+    }
+}
+%blue{
+    color: white;
+    border-color: $skyblue;
+    background: $skyblue;
+    &:hover,
+    &:focus{
+        background: $skyblue;
+        color: white;
+        color: $skyblue;
+        border-color: $skyblue;
+        background: white;
+    }
+    &:active{
+        color: darken($skyblue,10%);
+        border-color: darken($skyblue,10%);
+    }
+}
+%purple{
+    color: $purple;
+    border-color: $purple;
+    background: white;
+    &:hover,
+    &:focus{
+        background: $purple;
+        color: white;
+    }
+    &:active{
+        background: darken($purple,10%);
+    }
+}
+%solidblue{
+    color: white;
+    border-color: transparent;
+    background: $skyblue;
+    &:hover,
+    &:focus{
+        background: darken($skyblue, 10%);
+        color: white;
+    }
+    &:active{
+        background: darken($skyblue,20%);
+    }
+}
+%white{
+    color: white;
+    border-color: white;
+    background: transparent;
+    &:hover,
+    &:focus{
+        background: white;
+        color: $tomato;
+    }
+    &:active{
+        opacity: .9;
+    }
+}
+
+
+
+%discreet{
+    background: transparent;
+    border-color: transparent;
+}
+
+
+/// definitions des objets par noms - strings associations ///
+
+[class *= "button"]{
+    @extend .button;
+    &[class *= "big"]{
+        @extend %big; // bouton + big = %big //                       
+    }
+    &[class *= "medium"]{
+        @extend %medium; // bouton + medium = %medium //
+    }
+    &[class *= "small"]{
+        @extend %small; // bouton + small = %small //
+    }
+    &[class *= "red"]{
+        @extend %red; // bouton + red = %red //
+    }
+    &[class *= "blue"]{
+        @extend %blue; // bouton + blue = %blue //
+    }
+    &[class *= "purple"]{
+        @extend %purple; // bouton + purple = %purple //
+    }
+    &[class *= "solidblue"]{
+        @extend %solidblue; // bouton + solidblue = %solidblue //
+    }
+    &[class *= "slate"]{
+        @extend %slate; // bouton + slate = %slate //
+    }
+    &[class *= "white"]{
+        @extend %white; // bouton + white = %white //
+    }
+    &[class *= "discreet"]{
+        @extend %discreet; // bouton + discreet = %discreet //
+    }
+}

@@ -1,0 +1,76 @@
+// ============================== MULTICANAL PAGE =================================
+
+.multicanal{
+    .catch-banner{
+        h2{
+            color: white;
+            margin: 0 0 100px 0;
+        }
+    }
+    .intro{
+        text-align: center;
+        color: $slate-black;
+    }
+    .multicanal-pim,
+    .assortiment,
+    .publication{
+        .title{
+            background: white;
+        }
+        h4{
+            color: $slate-black;
+            font-family: $raleway;
+            text-transform: uppercase;
+            font-weight: 900;
+            font-size: 18px;
+        }
+        h3{
+            color: $tomato;
+            font-size: 22px;
+        }
+        > p{
+            background: $snow;
+            font-size: 18px;
+        }
+    }
+    .multicanal-pim{
+        .objectif{
+            background: $tomato;
+            text-align: center;
+            padding: 30px;
+            h4{
+                color: $tomato-dark;
+            }
+            span.icon{
+                display: inline-block;
+                width: 40px;
+                height: 40px;
+                margin: 15px;
+            }
+            p{
+                color: white;
+                background: initial;
+                font: 700 22px $raleway;
+                text-transform: uppercase;
+            }
+        }
+    }
+    .publication{
+        .title{
+            text-align: center;
+        }
+        .web,
+        .pao,
+        .connect{
+            color: white;
+            padding: 30px;
+            h4{
+                color: white;
+                text-align: center;
+            }
+        }
+        .web{       background: $tomato;}
+        .pao{       background: $purple;}
+        .connect{   background: $skyblue;}
+    }
+}

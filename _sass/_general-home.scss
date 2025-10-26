@@ -1,0 +1,342 @@
+// ==================================== HOME PAGE ==============================
+.home{
+    p{
+        font-size: 20px;
+    }
+
+    // ------------------------------- HOME CATCH BANNER --------------------------
+
+
+    .catch-banner .illustration{
+        .horizontal-illustration{            
+            position:relative;
+            width: 100%;
+            min-height:400px;
+            max-width: 100%;
+            margin-bottom: 100px;
+            background-color: $purple-light;
+            img{
+                max-width: 50%;
+            }
+
+            .banner-img1{
+                position:absolute;
+                width: 100%;
+                top:0px;
+                left: -25px;
+            }
+            .background-banner-img2{
+                background-color: $skyblue;
+                position:absolute;
+                max-width: 100%;
+                min-height: 400px;
+                max-height: 600px;
+                left: 50%;
+                top:0px;
+                /*deformation defaut*/
+                -webkit-transform:skewX(-9deg);
+                transform:skewX(-9deg);
+                border-left: 5px solid white;
+            } 
+            .banner-img2{
+                position:absolute;
+                width: 100%;
+                top:0px;
+                left: 50%;
+            }
+            .banner-img3{
+                z-index: 100;
+                position:absolute;
+                width: 22%;
+                top:0px;
+                left: 45%;
+            }
+            .subtitle{
+                z-index: 9000;
+                h2{
+                    background: $tomato;
+                    color: white;
+                    font-size: 28px;
+                    padding: 30px 15px 30px 15px;
+                    border: solid 5px white;
+                    text-align: center;
+                    text-transform: uppercase;       
+                }
+            }
+        } 
+        .subtitle{
+            z-index: 5000;
+            h2{
+                background: $tomato;
+                color: white;
+                font-size: 26px;
+                padding: 30px 45px 30px 45px;
+                border: solid 5px white;
+                text-align: center;
+                text-transform: uppercase;
+            } 
+        }
+    }
+
+
+
+
+
+// ------------------------------- BEGIN BANNER --------------------------
+
+    section.begin{
+        background: $snow;
+        //border: solid 5px white;
+        //width: 100%;
+        z-index: 2000;
+        margin-left: 10px;
+        input[type="email"]{
+            height: 45px;
+            line-height: 45px;
+            border-color: $skyblue;
+            border-radius: 0;
+            color: $skyblue;
+            box-shadow: none;
+            &::placeholder{
+                color: $skyblue;
+            }
+            &:focus{
+                border-color: darken($skyblue, 10%);
+            }
+            h6.begin-text {
+                font: 900 24px/1.3em $raleway;
+                color: $slate-black;
+            }
+        }
+        button[type="submit"]{
+            display: block;
+            height: 45px;
+            padding: 0px;
+        }
+        h6{
+            text-align: center;
+            margin-bottom: 20px;
+            margin-left: 35px;
+            margin-right: 35px;
+            margin-top: 40px;
+        }
+    }
+
+}
+
+// ------------------------------- ALL INDEX SECTIONS --------------------------
+
+
+.home{
+
+    //// TITRES DES SECTIONS ////
+    h3{
+        color: $slate-black;
+        width: 100%;
+        text-align: center;
+        margin-bottom: 20px;
+        .separator{
+            margin-bottom: 40px;
+            margin-top: 60px;
+        }
+    }
+    //// INTRO DES SECTIONS ////
+    h4{
+        font: 700 22px $raleway;
+        color: $slate-medium;
+        text-align: center;
+    }
+}
+
+
+
+////////// Partie "Suite Quable" //////////
+
+.home{
+
+    .suite-quable{
+        text-align: center;
+        margin-top: 50px;
+        margin-bottom: 100px;
+        z-index: 10001;
+        #container-quable{
+            text-align: center;
+            p{
+                margin-top: 20px;
+                font: 500 15px $raleway;
+                color: $slate-medium;
+            }   
+            h5{
+                font: 700 20px $raleway;
+                color: $slate-black;
+            }
+        }
+        
+    }
+    .comment{
+        position: relative;
+        margin-top: 20px;
+        margin-bottom: 50px;
+        h5{
+
+            color: $slate-black;
+            font: 700 26px $raleway;
+            text-align: center;
+        }
+    } 
+
+}
+
+
+
+////////// Partie "Notre Approche Métier" //////////
+.home{
+    .approach-jobs{
+        .jobs{
+            float: left;
+            position: relative;
+        }
+        //// Illustration ////
+        .team{
+            padding: 30px;
+            color: white;
+            //// Médaillon profil ////
+            .profile{
+                border-radius: 50%;
+                background: white;
+                text-align: center;
+                border: solid 5px transparent;
+                padding: 10px 15px 15px 15px;
+            }
+            //// Texte "équipe" ////
+            .title{
+                font: 700 175% $raleway;
+                text-transform: uppercase;
+                span{
+                    font-size: 70%;
+                }
+            }
+            //// équipe marketing ////
+            &.marketing{
+                background: $tomato;
+                float: right;
+                .profile{
+                    border-color: $tomato-dark
+                }
+            }
+            //// équipe commerciale ////
+            &.trade{
+                background: $skyblue;
+                .profile{
+                    border-color: $skyblue-dark
+                }
+            }
+            //// équipe DSI ////
+            &.dsi{
+                background: $slate-black;
+                float: right;
+                .profile{
+                    border-color: $slate-medium;
+                }
+            } 
+            //// équipe communication ////
+            &.com{
+                background: $purple;
+                .profile{
+                    border-color: $purple-dark
+                }
+            }
+        } // .team //
+        //// centre illustration ////
+        .centre{
+            position: absolute;
+        }
+    } // .approach-jobs
+
+} // end .home //
+
+
+
+// ------------------------------- SOLUTIONS SECTIONS --------------------------
+
+.home .solutions{
+    background: white;
+    z-index: 10000;
+    h3{
+        color: $slate-black;
+        border-bottom: solid 5px $slate-black;
+    }
+}
+
+.home section[class *= solution-]{
+    background: $tomato;
+    color: white;
+    h3{
+        color: $tomato-dark;
+    }
+    p{
+        width: 100%;
+    }
+    h4{
+        color: white;
+    }
+}
+
+.home section.solution-01{
+    z-index: 100;
+    .illustration{
+        margin-right: 0;
+
+    }
+    .description{
+        text-align: right;
+        margin-left: 0;
+    }
+}
+
+.home section.solution-02{
+    text-align: left;
+    z-index: 90;
+    background: $purple-light;
+    h3{
+        color: $purple-dark;
+    }
+    .description{
+        a:hover, a:focus{
+            color: $purple;
+        }
+    }
+    .illustration{
+        //padding: 0px 30px;
+    }
+
+}
+
+.home section.solution-03{
+    z-index: 80;
+    background: $skyblue;
+    padding-bottom: 60px;
+    h3{
+        color: $skyblue-dark;
+    }
+    .description{
+        text-align: right;
+        margin-left: 0;
+        a:hover, a:focus{
+            color: $skyblue;
+        }
+    }
+    .illustration{
+        margin-right: 0;
+        padding: 0 40px 0 40px;
+    }
+}
+
+.home section.solution-04{
+    z-index: 70;
+    .illustration{
+        margin-left: 0;
+        padding: 0 40px;
+    }
+}
+

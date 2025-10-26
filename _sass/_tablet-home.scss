@@ -1,0 +1,794 @@
+////////////////////////////////////////////////////////////////////////////////
+
+// TABLET // screens superior to 800px wide ////////////////////////////////////
+
+////////////////////////////////////////////////////////////////////////////////
+
+
+@media screen and (min-width:768px) and (max-width:1080px)  {
+	$column-width: 60px !global;
+	$gutter-width: 20px !global;
+	$columns: 12 !global;
+	$total-width: 100% !global;
+
+
+	// ============================== HOME PAGE =================================
+
+    // HOME PAGE ///////////////////////////////////////////////////////////////
+	////////////////////////////////////////////////////////////////////////////
+    
+
+    .home .solutions{
+    	@include column(6);
+    	@include pull(6);
+    	padding: 30px 30px 30px 0;
+    	margin-top: 30px;
+    	h3{
+        	text-align: right;
+        	padding-bottom: 30px;
+        	padding-top: 60px;
+    	}
+    }
+	.home section[class *= solution-]{
+		padding: 130px 0px;
+		margin-top: -100px;
+		.illustration, .description{
+		    width: 50%;
+		    float: left
+		}
+		.description{
+		    h4{
+		        font: italic 500 18px $archer-medium;
+		    }
+		    h3{
+		        margin: 15px 0;
+		    }
+		    p{
+		        font: 700 22px $raleway;
+		        margin-bottom: 60px;
+		    }
+		}
+	}
+
+	// ============================== CATCH BANNER =================================
+
+	// CATCH BANNER  ///////////////////////////////////////////////////////////
+	////////////////////////////////////////////////////////////////////////////
+	
+	.home .catch-banner img{
+    	top: 0;
+    	left: 0;
+    }
+    .home .catch-banner{
+    	@include column(12);
+    	position: relative;
+    	.vertical-illustration{
+		display: none;
+		}
+		.horizontal-illustration{
+			height:500px;
+			.banner-img1{
+				@include column(6);
+				max-width: 1080px;
+			}
+			.banner-img2{
+				@include column(8);
+				max-width: 1080px;
+			}
+			.background-banner-img2{
+				align-content: center;
+				@include column(8);
+				max-width: 1080px;
+				height:500px;
+			}
+		}	
+		.subtitle{
+			&.vertical{
+				display: none;
+			}
+		}
+	}
+
+
+	.subtitle{
+        position: absolute;
+        display: inline;
+    }
+    .catch-banner{
+    	@include column(12);
+        position: relative;
+        overflow: hidden;
+
+        .subtitle{
+        	@include column(4);
+        	z-index:2;
+	       	width: 100%;
+	       	margin-bottom: 150px;
+	       	margin-top: 400px;
+			h2{
+				font: 900 12px $raleway;
+	            margin-left: 5%;
+	    		margin-right: 5%;
+			}
+		}
+    }
+
+    section.begin{
+    	//@include column(12);
+		width: 100%;
+    	padding-top: 100px;
+    	padding-bottom: 40px;
+    	margin-right: auto;
+    	margin-left: 5px;
+    	position:relative;
+    	top:0;
+    	h4{
+    		font-size: 22px;
+    		margin: 30px 0 45px 0;
+    	}
+    	input{
+    	    @include column(5);
+    	    @include push(2);
+        	margin-right: 0px;
+        	margin-top: 40px;
+    	}
+    	button{
+    		@include column(3);
+    		@include pull(2);
+        	margin-left: 0px;
+        	margin-top: 40px;
+    	}
+	}
+
+
+
+	// SUITE QUABLE ///////////////////////////////////////////////////////////////
+	////////////////////////////////////////////////////////////////////////////
+
+
+	.home{
+		.suite-quable{
+			@include column(12);
+			/* --titre-- */
+			h4{
+			    @include column(8);
+			    @include push(2);
+			    @include pull(3);
+			    font: 700 24px $raleway;
+			}
+			/* --intro-- */
+			h3{ 
+				z-index:10;
+			}
+			/* --contenu-- */
+			#container-quable{
+  				display:flex;
+				height:100%;
+				width:100%;
+				flex-wrap:wrap;
+				align-items:middle;
+				justify-content:center;
+				padding-top: 30px;
+				div {
+				  margin:1em ;
+				}
+				hr {
+				  width:100%;
+				  visibility:hidden;
+				  margin:0;
+				}
+				.resume{
+					display:inline-flex;
+					flex-wrap:wrap;
+					align-items:center;
+					justify-content: center;
+					.illustration{
+						@include column(9);
+						&.img{
+							@include column(3);
+						}
+						&.text {
+							@include column(6);
+							text-align: left;
+						}				
+					}
+				}
+			}
+		}
+	}
+
+
+	// APPROCHE METIER ///////////////////////////////////////////////////////////////
+	////////////////////////////////////////////////////////////////////////////
+
+
+	.approach-jobs{
+			z-index: 500;
+	    	@include column(12);
+	    	.jobs{
+	    		//@include column(12);//
+	        	margin-top: 75px;
+	        	margin-bottom: 75px;
+	    	}
+	    	//// Illustration ////
+	    	.team{
+	        	@include column(5);
+	        	margin-bottom: $gutter-width;
+	        	//// Médaillon profil ////
+	        	.profile{
+	        	    width: 100px;
+	        	    height: 100px;
+	        	    float: left;
+	        	}
+	        	.title{
+	        	    padding-left: 1.5%;
+                	padding-top: 4%;
+				}
+	        	//// équipe marketing ////
+	        	&.marketing{
+	        		@include push(1);
+	            	float: left;
+	            	/// image profil ///
+	            	.profile{
+	            		/*float: left;*/
+	            		display: none;
+	            	}
+	            	/// texte ///
+	            	.title{
+	            		margin-left: 0px; 
+	        			text-align: left;
+	        		}
+	        	}
+	        	//// équipe commerciale ////
+	        	&.trade{
+	        		@include pull(1);
+	            	float: right;
+	            	/// image profil ///
+	        		.profile{
+	            		/*float: right;*/
+	            		display: none;
+	            	}
+	            	/// texte ///
+	            	.title{
+	            		padding-right: 0px; 
+	        			text-align: right;
+	        		}
+	        	}
+	        	//// équipe communication ////
+	        	&.com{
+	        		@include push(1);
+	            	float: left;
+	            	/// image profil ///
+	        		.profile{
+	            		/*float: left;*/
+	            		display: none;
+	            	}
+	            	/// texte ///
+	            	.title{
+	            		margin-left: 0px; 
+	        			text-align: left;
+	        			}
+	        	}
+	        	//// équipe DSI ////
+	        	&.dsi{
+	        		@include pull(1);
+	        		float: right;
+	        		/// image profil ///
+	        		.profile{
+	            		/*float: right;*/
+	            		display: none;
+	            	}
+	            	/// texte ///
+	        		.title{
+	        			padding-right: 0px; 
+	        			text-align: right;
+	        		}
+
+	        	}
+	        }
+		//// centre illustration ////
+    	.centre{
+			@include column(2.5);
+			@include push(4.75);
+			margin-top: 44px;
+	    }
+	}
+
+
+	// APPROCHE ROISTE ///////////////////////////////////////////////////////////////
+	////////////////////////////////////////////////////////////////////////////
+
+
+	.roiste{
+		@include clearfix();
+	    .rouage-vertical{
+	    	display:none;
+	    }
+	    h4{
+	    	padding-bottom: 50px;
+	    }
+	
+
+
+	/////////////////////////////////// ROUAGES ////////////////////////////////////
+
+
+
+	///////// Positions des ROUAGES /////////
+
+		.ill-roi{
+			margin-left: 7.5%;
+			margin-right: 7.5%;
+			width: 700px;
+			height: 700px;
+			#rouage-business{
+				position:absolute;
+				margin-left: 480px;
+				margin-top: 300px;
+			}
+			#rouage-fiabilite{
+				position:absolute;
+				margin-left: -6px;
+				margin-top: 120px;
+			}	
+			#rouage-kpis{
+				position:absolute;
+				margin-left: 161px;
+				margin-top: 225px;
+			}
+			#rouage-utilisateurs{
+				position:absolute;
+				margin-left: 285px;
+				margin-top: 380px;
+			}
+			#rouage-confiance{
+				position:absolute;
+				margin-left: 10px;
+				margin-top: -35px;
+			}
+			#rouage-productivite{
+				position:absolute;
+				margin-left: 130px;
+				margin-top: 420px;
+			}
+			#rouage-ttm{
+				position:absolute;
+				margin-left: 360px;
+				margin-top: 230px;
+			}
+			#rouage-logo{
+				display:none;
+				/*position:absolute;
+				margin-left: 50px;
+				margin-top: -135px;*/
+			}
+			#rouage-alone{
+				position:absolute;
+				margin-left: 575px;
+				margin-top: 550px;
+			}
+
+
+		///////// Superposition rouage/contenu /////////
+
+			.rouage{
+				// Rouage XL //	
+				&.xl{
+					position: relative;   		// superposition
+				    z-index: 9000;			// superposition
+				    width: 250px;				// taille largeur
+				    height: 250px;				// taille hauteur
+				    vertical-align: middle;		// aligment dans parent
+				}
+				&.money{
+					position: absolute;  		// superposition
+				    z-index: 8000;				// superposition
+				    width: 215px;				// taille largeur
+				    padding-left:35px;			// égalisation largeur = rouage xl
+				    padding-top:35px;			// égalisation hauteur = rouage xl
+				    vertical-align: middle;		// alignement dans parent
+				}
+				// Rouage L //
+				&.l{ 
+					position: relative;   		// superposition
+					z-index: 9000;			    // superposition
+					width: 190px;				// taille largeur
+				    height: 190px;				// taille hauteur
+				    vertical-align: middle;		// aligment dans parent
+				}
+				&.check-ok{
+					position: absolute;  		// superposition
+				    z-index: 8000;				// superposition
+				    width: 160px;				// taille largeur
+				    height: 160px;				// taille hauteur
+				    padding-left: 30px;			// égalisation largeur = rouage l
+				    padding-top: 30px;			// égalisation hauteur = rouage l
+				    vertical-align: middle;		// alignement dans parent
+				}
+				&.one-kpi{
+					position: absolute;  		// superposition
+				    z-index: 8000;				// superposition
+				    width: 160px;				// taille largeur
+				    height: 160px;				// taille hauteur
+				    padding-left:30px;			// égalisation largeur = rouage l
+				    padding-top:30px;			// égalisation hauteur = rouage l
+				    vertical-align: middle;		// alignement dans parent
+				}
+				&.user-face{
+					position: absolute;  		// superposition
+				    z-index: 8000;				// superposition
+				    width: 160px;				// taille largeur
+				    height: 160px;				// taille hauteur
+				    padding-left:30px;			// égalisation largeur = rouage l
+				    padding-top:30px;			// égalisation hauteur = rouage l
+				    vertical-align: middle;		// alignement dans parent
+				}
+				// Rouage M //
+				&.m{
+					position: relative;   		// superposition
+				    z-index: 9000;			    // superposition
+				    width: 150px;				// taille largeur
+				    height: 150px;				// taille hauteur
+				    vertical-align: middle;		// aligment dans parent
+				}
+				&.shake-hands{
+					position: absolute;  		// superposition
+				    z-index: 8000;				// superposition
+				    width: 114px;				// taille largeur
+				    height: 114px;				// taille hauteur
+				    padding-left:36px;			// égalisation largeur = rouage m
+				    padding-top:36px;			// égalisation hauteur = rouage m
+				    vertical-align: middle;		// alignement dans parent
+				}
+				&.blue{
+				    z-index: 9000;			// superposition
+				}
+				&.time-blue{
+					position: absolute;  		// superposition
+				    z-index: 8000;				// superposition
+				    width: 110px;				// taille largeur
+				    height: 110px;				// taille hauteur
+				    padding-left:40px;			// égalisation largeur = rouage m
+				    padding-top:40px;			// égalisation hauteur = rouage m
+				    vertical-align: middle;		// alignement dans parent
+				}
+				&.red{
+				    z-index: 9000;			// superposition
+				}
+				&.time-red{
+					position: absolute;  		// superposition
+				    z-index: 8000;				// superposition
+				    width: 110px;				// taille largeur
+				    height: 110px;				// taille hauteur
+				    padding-left:40px;			// égalisation largeur = rouage m
+				    padding-top:40px;			// égalisation hauteur = rouage m
+				    vertical-align: middle;		// alignement dans parent
+				}
+				// Rouage S //
+				&.s{
+					position: relative;   		// superposition
+				    width: 100px;				// taille largeur
+				    height: 100px;				// taille hauteur
+				    vertical-align: middle;		// aligment dans parent
+				    &.logo{
+				    	z-index: 9000;				// superposition
+					}
+				}
+				/*&.quable-logo{
+					position: absolute;  		// superposition
+				    z-index: 8000;				// superposition
+				    width: 66px;				// taille largeur
+				    height: 50px;				// taille hauteur
+				    padding-left:33px;			// égalisation largeur = rouage s
+				    padding-top:34px;			// égalisation hauteur = rouage s
+				    vertical-align: middle;		// alignement dans parent
+				}*/
+			} // end .rouage
+
+		///////// Position des traits des LEGENDES illustration roiste  //////////
+			.rouage{
+				&.trait{
+					position: absolute;
+					z-index: 7500;
+					&.fiabilite{
+						padding-left:60px;
+						padding-top:159px;
+						width: 110px;
+					}
+					&.kpi{
+						padding-left:233px;
+						padding-top:151px;
+						width: 285px;
+					}
+					&.productivite{
+						padding-left:180px;
+						padding-top:400px;
+						width: 230px;
+					}
+					&.utilisateurs{
+						padding-left:406px;
+						padding-top:148px;
+						width: 458px;
+					}
+					&.ttm{
+						padding-left:355px;
+						padding-top:416px;
+						width: 406px;
+					}
+					&.business{
+						padding-left:578px;
+						padding-top:237px;
+						width: 632px;
+					}
+				}
+			} // end .rouage
+
+
+		///////// Position des textes des LEGENDES illustration roiste ///////////
+
+			.legendes{
+				font-style: italic;
+				font-size: 17px;
+				color: $slate-medium;
+				position: absolute;
+				z-index: 8500;
+				&.fiabilite{
+					padding-left:4px;
+					padding-top:375px;
+				}
+				&.kpi{
+					padding-left:187px;
+					padding-top:115px;
+					text-align: center;
+				}
+				&.productivite{
+					padding-left:122px;
+					padding-top:610px;
+				}
+				&.utilisateurs{
+					padding-left:275px;
+					padding-top:635px;
+				}
+				&.ttm{
+					padding-left:350px;
+					padding-top:135px;
+				}
+				&.business{
+					padding-left:515px;
+					padding-top:225px;
+				}	
+			}
+
+		///////// DEBUT animations rouages roiste ////////////
+
+			.rouage {
+				// temps de déroulement de l'animation //
+				&.xl  img{
+				  -webkit-transition:-webkit-transform 3.0s; // Chrome Safari
+				  -moz-transition:-moz-transform 3.0s;       // Mozilla
+				  -o-transition:-o-transform 3.0s;           // Opéra
+				  -ms-transition:-ms-transform 3.0s;         // IE
+				  transition:transform 3.0s;
+				}
+				&.l  img{
+				  -webkit-transition:-webkit-transform 3.0s; // Chrome Safari
+				  -moz-transition:-moz-transform 3.0s;       // Mozilla
+				  -o-transition:-o-transform 3.0s;           // Opéra
+				  -ms-transition:-ms-transform 3.0s;         // IE
+				  transition:transform 3.0s;
+				}
+				&.m  img{
+				  -webkit-transition:-webkit-transform 2.5s; // Chrome Safari
+				  -moz-transition:-moz-transform 2.5s;       // Mozilla
+				  -o-transition:-o-transform 2.5s;           // Opéra
+				  -ms-transition:-ms-transform 2.5s;         // IE
+				  transition:transform 2.5s;
+				}
+				&.s  img{
+				  -webkit-transition:-webkit-transform 2.5s; // Chrome Safari
+				  -moz-transition:-moz-transform 2.5s;       // Mozilla
+				  -o-transition:-o-transform 2.5s;           // Opéra
+				  -ms-transition:-ms-transform 2.5s;         // IE
+				  transition:transform 2.5s;
+				}
+				// dégrès de rotation des rouages //
+				&.xl  img:hover{
+				  -webkit-transform:rotate(200deg); 	// Chrome Safari
+				  -moz-transform:rotate(200deg); 		// Mozilla
+				  -o-transform:rotate(200deg); 			// Opéra
+				  -ms-transform:rotate(200deg); 		// IE
+				  transform:rotate(200deg);
+				}
+				&.l  img:hover{
+				  -webkit-transform:rotate(200deg); 	// Chrome Safari
+				  -moz-transform:rotate(200deg); 		// Mozilla
+				  -o-transform:rotate(200deg); 			// Opéra
+				  -ms-transform:rotate(200deg); 		// IE
+				  transform:rotate(200deg);
+				}
+				&.m  img:hover{
+				  -webkit-transform:rotate(200deg); 	// Chrome Safari
+				  -moz-transform:rotate(200deg); 		// Mozilla
+				  -o-transform:rotate(200deg); 			// Opéra
+				  -ms-transform:rotate(200deg); 		// IE
+				  transform:rotate(200deg);
+				}
+				&.s  img:hover{
+				  -webkit-transform:rotate(200deg); 	// Chrome Safari
+				  -moz-transform:rotate(200deg); 		// Mozilla
+				  -o-transform:rotate(200deg); 			// Opéra
+				  -ms-transform:rotate(200deg); 		// IE
+				  transform:rotate(200deg);
+				}
+			} // end .rouage
+			
+		} // end .ill-roi
+		} // end .roiste
+
+	////////// FIN animation rouages roiste ////////////
+
+	//============ fin HOME "Notre Approche Roiste" ============//
+
+	// SOLUTIONS PIM ///////////////////////////////////////////////////////////////
+	////////////////////////////////////////////////////////////////////////////
+
+	.home .solutions{
+    	@include column(11);
+    	@include pull(0.5);
+    	@include push(0.5);
+    	margin-top: 20px;
+    	margin-bottom: 60px;
+    	text-align: center;
+    	h3{
+        	padding-bottom: 20px;
+        	font-size: 20px;
+        	padding-top: 40px;
+    	}
+    }
+	.home section[class *= solution-]{
+		padding: 30px 0;
+		@include column(11);
+	    @include push(0.5);
+	    @include pull(0.5);
+	    position: relative;
+		.illustration{
+		    width: 50%;
+		    position: absolute;
+		    padding: 30px 0 10px 0 !important;
+		    top: 17%;
+		    left: 25%;
+		}
+		.description{
+		    width: 100%;
+		    text-align: left !important;
+		    padding: 30px;
+		    padding-top: 72%;
+		    h4{
+		        font: italic 500 18px $archer-medium;
+		    }
+		    h3{
+		        margin: 15px 0;
+		    }
+		    p{
+		        font: 700 22px $raleway;
+		        width: 100%;
+		        margin: 0 0 30px 0 !important;
+		        text-align: center;
+		        padding: 0 100px 0 100px;
+		    }
+		    a.small-white-button{
+		    	padding: 14px;
+		    	width: 100%;
+		    	text-align: center;
+		    	font-size: 12px;
+		    	font-weight: 600;
+		    	line-height: 16px;
+		    	height: auto;
+		    	background: white;
+		    	color: $tomato;
+		    }
+		}
+	}
+
+	.home section.solution-02 .description{
+		a.small-white-button{
+			color: $purple;
+		}
+	}
+	.home section.solution-03 .description{
+		a.small-white-button{
+			color: $skyblue;
+		}
+	}
+	.home section.solution-04{
+		margin-top: -120px;
+		.illustration{
+			margin-bottom: 55px;
+			width: 45%;
+		}
+	}
+
+
+	/*/// SOLUTIONS PIM Ancien code : ////
+
+	.home section.solution-01{
+	    @include column(9);
+	    @include push(3);
+	    padding-bottom: 60px;
+	    p{
+            padding-left: $column-width;
+        }
+        .illustration{
+        	padding: 0 50px;
+        }
+	}
+	.home section.solution-02{
+	    @include column(9);
+	    @include pull(3);
+		padding-bottom: 60px;
+		.description{
+		    padding-right: $gutter-width;
+		}
+		.illustration{
+        	margin-left: 0;
+		    padding: 0 40px;
+    	}
+	}
+	.home section.solution-03{
+	    @include column(8);
+	    @include push(3);
+	    @include pull(1);
+	    .description{
+	    	p{
+       			padding-left: $column-width;
+	    	}
+	    }
+	}
+	.home section.solution-04{
+	    @include column(9);
+	    @include push(1);
+	    @include pull(2);
+		margin-top: 20px;
+	    .description{
+	        padding-right: $gutter-width;
+	    }
+	}*/
+
+
+	// ============================== CONTACT PAGE =================================
+
+	// CONTACT PAGE  ///////////////////////////////////////////////////////////
+	////////////////////////////////////////////////////////////////////////////
+	
+	.contact{
+		.contact-info{
+		    @include column(12);
+		    img{
+		        margin-bottom: -90px;
+		    }
+		    .adresse{
+		    	@include column(4);
+		    	@include push(4);
+		    	@include pull(4);
+		    }
+		}
+		.contact-form{
+			@include column(12);
+			margin: 90px 0;
+			h3{
+				@include column(5);
+            	padding-left: $column-width + $gutter-width;
+				margin-left: 0;
+			}
+			form{
+				@include column(5);
+				@include pull(2);
+				margin-right: 0;
+				padding-top: 0;
+				border-top: none;
+				padding-left: 20px;
+				border-left: solid 5px $slate-dark;
+			}
+		}
+	}
+}

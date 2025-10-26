@@ -1,0 +1,76 @@
+// ========================= EQUIPE PAGE =======================================
+
+.equipe{
+    .founders, .partners{
+        @include clearfix();
+        h2{
+            font: 900 28px $raleway;
+            text-transform: uppercase;
+            text-align: center;
+            color: $tomato;
+            margin: 30px 0;
+        }
+        h3{
+            text-align: center;
+            margin: 45px 0;
+        }
+        .profile{
+            text-align: center;
+            img{
+                border-radius: 50%;
+                width: 100%;
+                background: $snow;
+            }
+            .name, .poste{
+                margin: 10px 0;
+                a:hover, a:focus{
+                    color: $tomato;
+                }
+            }
+            .name{
+                font: 800 14px $raleway;
+            }
+            .poste{
+                font: 800 16px $raleway;
+                text-transform: uppercase;
+            }
+        }
+    }
+    .separator{
+        display: block;
+        margin: 60px auto;
+    }
+    .team{
+        @include clearfix();
+        h3{
+            color: $tomato;
+            background: white;
+            z-index: 1000;
+            position: relative;
+        }
+        p{
+            background: $tomato;
+            color: white;
+            font: 400 20px/26px $archer-book;
+            z-index: 100;
+            position: relative;
+        }
+        img{
+            z-index: 2;
+            position: relative;
+        }
+        h4{
+            background: white;
+            font: 800 20px $raleway;
+            z-index: 100;
+            position: relative;
+        }
+    }
+    .support{
+        p{
+            font: 800 14px $raleway;
+            margin: 10px 0;
+            text-align: center;
+        }
+    }
+}

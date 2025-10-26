@@ -1,0 +1,131 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+---
+@charset "utf-8";
+
+
+
+//!- - - - - - - - - - - - - - - - COLORS - - - - - - - - - - - - - - - - - - -
+
+
+$tomato: 		#FF5C5F;
+$tomato-medium:	#EA5457;
+$tomato-dark:	#aa3d3f;
+
+$skyblue:		#5EB7FF;
+$skyblue-dark:	#296392;
+
+$purple-light: 	#714c8d;
+$purple:		#6c428d;
+$purple-dark:	#380063;
+
+$snow: 			#ededed;
+$slate-light: 	#D3D9DE;
+$slate-medium: 	#72808C;
+$slate-dark: 	#535C66;
+$slate-black: 	#3A4047;
+
+
+
+
+//! - - - - - - - - - - - - - - - - TYPEFACES - - - - - - - - - - - - - - - - - -
+
+@import url("https://fonts.googleapis.com/css?family=Raleway:400,700,800,900");
+
+
+
+@font-face {
+	font-family:'Archer-Book';
+	src: url('../fonts/Archer-Book.eot');
+	src: url('../fonts/Archer-Book.eot?#iefix') format('embedded-opentype'),
+		url('../fonts/Archer-Book.woff') format('woff'),
+		url('../fonts/Archer-Book.ttf') format('truetype'),
+		url('../fonts/Archer-Book.otf') format('opentype'),
+		url('../fonts/Archer-Book.svg#Archer-Book') format('svg');
+	font-weight: 400;
+	font-style: normal;
+	font-stretch: normal;
+}
+
+@font-face {
+	font-family:'Archer-Medium';
+	src: url('../fonts/Archer-Medium.eot');
+	src: url('../fonts/Archer-Medium.eot?#iefix') format('embedded-opentype'),
+		url('../fonts/Archer-Medium.woff') format('woff'),
+		url('../fonts/Archer-Medium.ttf') format('truetype'),
+		url('../fonts/Archer-Medium.otf') format('opentype'),
+		url('../fonts/Archer-Medium.svg#Archer-Medium') format('svg');
+	font-weight: 500;
+	font-style: normal;
+	font-stretch: normal;
+}
+
+
+
+$archer-book: 'Archer-Book', serif;
+$archer-medium: 'Archer-Medium', serif;
+$raleway: 'Raleway', sans-serif;
+
+
+
+
+// Import partials from `sass_dir` (defaults to `_sass`)
+
+
+
+@import
+		"reset",
+		"grid",
+
+		// mobile //
+		"mobile",
+		"mobile-home",
+		"mobile-pim",
+		"mobile-references",
+		"mobile-equipe",
+		"mobile-partenaires",
+		"mobile-multicanal",
+		"mobile-catalogue",
+		"mobile-contact",
+
+
+		// tablet //
+		"tablet",
+		"tablet-home",
+		"tablet-pim",
+		"tablet-references",
+		"tablet-equipe",
+		"tablet-partenaires",
+		"tablet-multicanal",
+		"tablet-catalogue",
+
+
+		// desktop //
+		"desktop",
+		"desktop-home",
+		"desktop-pim",
+		"desktop-references",
+		"desktop-equipe",
+		"desktop-partenaires",
+		"desktop-multicanal",
+		"desktop-catalogue",
+		"desktop-contact",
+
+		// general //
+        "general",
+        "general-buttons",
+        "general-home",
+        "general-pim",
+        "general-references",
+		"general-equipe",
+        "general-partenaires",
+        "general-multicanal",
+        "general-catalogue",
+        "general-contact",
+        "general-partenaires-banner",
+
+
+        "syntax-highlighting"
+      
+                
+;

@@ -1,0 +1,46 @@
+---
+layout: default
+---
+
+
+<div class="wrapper">
+
+{% if page.cover_image %}
+<div class="article-cover">
+    <div>
+        <center><img src="/images/{{ page.cover_image }}" class="image" width="700"></center>
+
+    </div>
+</div>
+{% endif %}
+<article>
+
+    <div class="container">
+        <header>
+            <h1 class="title">{{ page.title }}</h1>
+            {% if page.subtitle %}<h2 class="secondtitle">{{ page.subtitle }}</h2>{% endif %}
+        </header>
+
+        <section>
+            {{ content }}
+        </section>
+
+
+    </div>
+</article>
+
+{% include ask-a-demo-banner.html catch="convaincu par notre approche ?"%}
+
+</div>
+
+<script>
+
+
+
+var imgtozoom = document.querySelector(".full img");
+
+imgtozoom.addEventListener("click", function(e){
+    classie.toggle( e.target, 'zoom' );
+});
+
+</script>

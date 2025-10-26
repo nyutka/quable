@@ -1,0 +1,123 @@
+
+////////////////////////////////////////////////////////////////////////////////
+
+// MOBILE // screens inferior to 800px wide ///////////////////////////////////
+
+////////////////////////////////////////////////////////////////////////////////
+
+
+@media screen and (max-width: 768px) {
+	$column-width: 60px !global;
+	$gutter-width: 20px !global;
+	$columns: 12 !global;
+	$total-width: 100% !global;
+
+
+
+
+	// ============================== MULTICANAL PAGE =================================
+
+	// MULTICANAL PAGE  ////////////////////////////////////////////////////////
+	////////////////////////////////////////////////////////////////////////////
+	.multicanal{
+		.catch-banner{
+	        position: relative;
+	        padding-top: 0px;
+	        overflow: hidden;
+	        .image-container{
+	        	@include column(12);
+	        	height: 200px;
+	        	overflow: hidden;
+	        	margin-bottom: 20px;
+	        	img{
+	        		height: 100%;
+	        		max-width: initial;
+	        		width: auto;
+	        	}
+	        }
+	        h2{
+	        	position: absolute;
+	        	width: 100%;
+	        	top: 60px;
+	            font: 900 24px $raleway;
+	            color: $slate-black;
+	            text-transform: uppercase;
+	            text-align: center;
+	        }
+	        .subtitle{
+	        	@include column(12);
+	            background: white;
+	            text-align: center;
+	            p{
+	            	margin-bottom: 0;
+	            }
+	        }
+	    }
+		.intro{
+			h4{
+			    @include column(12);
+			    font: 700 20px $raleway;
+			}
+			.separator{
+			    margin: 60px 0;
+			}
+		}
+		.multicanal-pim,
+		.assortiment{
+			.title,
+			>p,
+			.illustration,
+			.objectif,
+			.btn-container{
+				@include column(10);
+				@include push(1);
+				@include pull(1);
+			}
+			.title{
+				position: relative;
+				text-align: center;
+				margin-bottom: 20px;
+			}
+			> p{
+				padding: 30px;
+			}
+			.illustration{
+				padding: 20px;
+			}
+			.btn-container{
+			    padding: 30px 0px;
+			    text-align: center;
+			    .separator{
+			    	margin: 60px 0;
+			    }
+			}
+		}
+		.publication{
+			.title,
+			.web,
+			.pao,
+			.connect{
+				@include column(10);
+				@include push(1);
+				@include pull(1);
+				margin-bottom: 30px;
+				p{
+					font: 400 16px/24px $archer-book;
+				}
+				.illustration{
+					height: 80px;
+                	margin: 20px auto;
+				}
+			}
+			.web .illustration{
+				width: 200px;
+			}
+			.pao .illustration{
+				width: 100px;
+			}
+			.connect .illustration{
+				width: 80px;
+			}
+		}
+	}
+}

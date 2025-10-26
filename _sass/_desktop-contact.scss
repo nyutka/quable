@@ -1,0 +1,50 @@
+////////////////////////////////////////////////////////////////////////////////
+
+// DESKTOP //  screens superior to 1080px wide /////////////////////////////////
+
+////////////////////////////////////////////////////////////////////////////////
+
+
+@media screen and (min-width: 1080px){
+	$column-width: 70px !global;
+	$gutter-width: 20px !global;
+	$columns: 12 !global;
+	$total-width: gridsystem-width($columns) !global;
+
+
+	// CONTACT PAGE  ///////////////////////////////////////////////////////////
+	////////////////////////////////////////////////////////////////////////////
+	.contact{
+		.contact-info{
+		    @include column(12);
+		    img{
+		        margin-bottom: -90px;
+		    }
+		    .adresse{
+		    	@include column(4);
+		    	@include push(4);
+		    	@include pull(4);
+		    }
+		}
+		.contact-form{
+			width: 100%;
+			float: left;
+			position: relative;
+			@include clearfix();
+			margin-top: 90px;
+			margin-bottom: 90px;
+			h3{
+				@include column(4);
+				@include push(1);
+				margin-bottom: 20px;
+			}
+			form{
+				@include column(5);
+				@include pull(2);
+				padding-top: 20px;
+				padding-left: 50px;
+				border-left: solid 5px $slate-dark;
+			}
+		}
+	}
+}

@@ -1,0 +1,90 @@
+////////////////////////////////////////////////////////////////////////////////
+
+// TABLET // screens superior to 800px wide ////////////////////////////////////
+
+////////////////////////////////////////////////////////////////////////////////
+
+
+@media screen and (min-width:768px) and (max-width:1080px)  {
+	$column-width: 60px !global;
+	$gutter-width: 20px !global;
+	$columns: 12 !global;
+	$total-width: 100% !global;
+
+
+	// ============================== PARTENAIRE PAGE =================================
+
+	// PARTENAIRES PAGE  ////////////////////////////////////////////////////////
+	////////////////////////////////////////////////////////////////////////////
+	.partenaires{
+		.catch-banner h2{
+            font-size: 30px;
+		}
+		.subtitle{
+			h4{
+			    font: 700 24px/36px $raleway;
+			    padding: 30px;
+			    color: $slate-black;
+			}
+		}
+		.benefits{
+			padding-bottom: 20%;
+			margin-bottom: 60px;
+			.illustration{
+				@include column(4);
+				@include push(4);
+				@include pull(4);
+			}
+			p{
+				@include column(3);
+				font: 700 20px $raleway;
+				&.benefit-1{
+					top: 10px;
+					left: 22%;
+					text-align: right;
+				}
+				&.benefit-2{
+					top: 30%;
+					left: 65%;
+				}
+				&.benefit-3{
+					top: 70%;
+					left: 36%;
+				}
+			}
+		}
+		.argument{
+			text-align: center;
+			.separator{
+				@include column(2);
+				@include push(5);
+				@include pull(5);
+
+			}
+			.title{
+				@include column(5);
+				@include push(1);
+				padding: 30px;
+				z-index: 20;
+			}
+			.illustration{
+				@include column(4.5);
+				@include push(1);
+				@include pull(0.5);
+				margin-top: 90px;
+
+			}
+			p{
+				@include column(5);
+				padding: 90px 30px 30px 30px;
+				margin-top: -60px;
+				z-index: 2;
+			}
+		}
+		.conclusion{
+			@include column(4);
+			@include push(4);
+			@include pull(4);
+		}
+	}
+}
