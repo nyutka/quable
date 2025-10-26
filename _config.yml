@@ -2,7 +2,7 @@
 title: Quable
 email: contact@quable.com
 description: Gestion centralisée de référentiel produit et Automatisation de catalogues
-baseurl: "quable" # the subpath of your site, e.g. /blog/
+baseurl: "" # the subpath of your site, e.g. /blog/
 url: "https://www.quable.com" #http://www.quable.com the base hostname & protocol for your site
 twitter_username: QuablePim
 github_username:  jekyll
