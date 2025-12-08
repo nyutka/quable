@@ -1,11 +1,18 @@
 # Gemfile
 source "https://rubygems.org"
 
-# Use a stable Jekyll 3.x (safer for older sites and plugins like jekyll-paginate)
-gem "jekyll", "~> 3.9"
+# Pin Ruby version Netlify is using (from your log: 3.4.7)
+ruby "3.4.7"
 
-# Plugins used in _config.yml
+# Jekyll itself
+gem "jekyll", "~> 3.10"
+
+# Plugins you use in _config.yml
 gem "jekyll-paginate", "~> 1.1"
 
-# Optional – only if you really want the CSS autoprefixer and it still works:
-# gem "octopress-autoprefixer"
+# Needed for Jekyll serve on modern Ruby when running locally
+gem "webrick", "~> 1.8"
+
+# Fix Ruby 3.4+ removing these from default gems
+gem "base64"
+gem "logger"
