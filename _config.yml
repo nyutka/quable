@@ -9,11 +9,13 @@ github_username:  jekyll
 
 # Build settings
 markdown: kramdown
-gems:
-  - octopress-autoprefixer
+
+plugins:
   - jekyll-paginate
+
+
 sass:
-    style: :compressed
+  style: :compressed
 
 paginate: 10
 paginate_path: '/articles/page:num'
